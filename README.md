@@ -9,6 +9,7 @@
 | Инструмент | Статус | Основание / что осталось |
 | --- | --- | --- |
 | [Расшифровка](tools/transcribe/README.md) | Готов | Проверен на рабочих материалах; Bash + ffmpeg + whisper.cpp |
+| [Скачивание из VK](tools/download/README.md) | На проверке | yt-dlp + ffmpeg; список форматов проверен, скачивание запущено Иваном |
 | [Edge Aberration](resolve/fusion/templates/effects/edge-aberration/README.md) | Готов | Применён в бесплатном Resolve 21.1 |
 | [Film Grain Look](resolve/fusion/templates/effects/film-grain-look/README.md) | На проверке | Подключён; визуальный результат требует подтверждения |
 | [Type Drift](resolve/fusion/templates/generators/type-drift/README.md) | На проверке | Проверена структура; нужен просмотр и рендер в Resolve |
